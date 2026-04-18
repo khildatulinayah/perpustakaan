@@ -1,0 +1,1 @@
+# TODO: Add Book Covers to Seeder\n\n## Steps\n\n### 1. [PENDING] Edit DatabaseSeeder.php\n   - Add 'cover' field to all 20 books\n   \n### 2. [PENDING] Test seeding\n   - `php artisan migrate:fresh --seed`\n   - Verify covers field populated\n\n### 3. [PENDING] Frontend verification\n   - Check `/pustakawan/books` displays cover paths\n\n### 4. [PENDING] Complete\n
